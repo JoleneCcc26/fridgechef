@@ -1,0 +1,47 @@
+{
+  "chicken breast": {"category": "protein", "calories": 165, "protein_g": 31.0, "carbs_g": 0.0, "fat_g": 3.6},
+  "ground beef":    {"category": "protein", "calories": 250, "protein_g": 26.0, "carbs_g": 0.0, "fat_g": 17.0},
+  "egg":            {"category": "protein", "calories": 143, "protein_g": 13.0, "carbs_g": 1.1, "fat_g": 10.0},
+  "tofu":           {"category": "protein", "calories": 76,  "protein_g": 8.0,  "carbs_g": 1.9, "fat_g": 4.8},
+  "shrimp":         {"category": "protein", "calories": 99,  "protein_g": 24.0, "carbs_g": 0.2, "fat_g": 0.3},
+  "salmon":         {"category": "protein", "calories": 208, "protein_g": 20.0, "carbs_g": 0.0, "fat_g": 13.0},
+  "black beans":    {"category": "protein", "calories": 132, "protein_g": 8.9,  "carbs_g": 24.0,"fat_g": 0.5},
+  "chickpeas":      {"category": "protein", "calories": 164, "protein_g": 8.9,  "carbs_g": 27.0,"fat_g": 2.6},
+  "bacon":          {"category": "protein", "calories": 541, "protein_g": 37.0, "carbs_g": 1.4, "fat_g": 42.0},
+
+  "onion":          {"category": "veg", "calories": 40, "protein_g": 1.1, "carbs_g": 9.3, "fat_g": 0.1},
+  "tomato":         {"category": "veg", "calories": 18, "protein_g": 0.9, "carbs_g": 3.9, "fat_g": 0.2},
+  "bell pepper":    {"category": "veg", "calories": 31, "protein_g": 1.0, "carbs_g": 6.0, "fat_g": 0.3},
+  "broccoli":       {"category": "veg", "calories": 34, "protein_g": 2.8, "carbs_g": 7.0, "fat_g": 0.4},
+  "spinach":        {"category": "veg", "calories": 23, "protein_g": 2.9, "carbs_g": 3.6, "fat_g": 0.4},
+  "carrot":         {"category": "veg", "calories": 41, "protein_g": 0.9, "carbs_g": 10.0,"fat_g": 0.2},
+  "mushroom":       {"category": "veg", "calories": 22, "protein_g": 3.1, "carbs_g": 3.3, "fat_g": 0.3},
+  "zucchini":       {"category": "veg", "calories": 17, "protein_g": 1.2, "carbs_g": 3.1, "fat_g": 0.3},
+  "lettuce":        {"category": "veg", "calories": 15, "protein_g": 1.4, "carbs_g": 2.9, "fat_g": 0.2},
+  "potato":         {"category": "veg", "calories": 77, "protein_g": 2.0, "carbs_g": 17.0,"fat_g": 0.1},
+  "corn":           {"category": "veg", "calories": 86, "protein_g": 3.2, "carbs_g": 19.0,"fat_g": 1.2},
+
+  "rice":           {"category": "grain", "calories": 130, "protein_g": 2.7, "carbs_g": 28.0, "fat_g": 0.3},
+  "pasta":          {"category": "grain", "calories": 131, "protein_g": 5.0, "carbs_g": 25.0, "fat_g": 1.1},
+  "bread":          {"category": "grain", "calories": 265, "protein_g": 9.0, "carbs_g": 49.0, "fat_g": 3.2},
+  "tortilla":       {"category": "grain", "calories": 218, "protein_g": 5.7, "carbs_g": 36.0, "fat_g": 5.8},
+  "oats":           {"category": "grain", "calories": 389, "protein_g": 17.0,"carbs_g": 66.0, "fat_g": 7.0},
+  "quinoa":         {"category": "grain", "calories": 120, "protein_g": 4.4, "carbs_g": 21.0, "fat_g": 1.9},
+  "flour":          {"category": "grain", "calories": 364, "protein_g": 10.0,"carbs_g": 76.0, "fat_g": 1.0},
+
+  "milk":           {"category": "dairy", "calories": 42,  "protein_g": 3.4, "carbs_g": 5.0, "fat_g": 1.0},
+  "butter":         {"category": "dairy", "calories": 717, "protein_g": 0.9, "carbs_g": 0.1, "fat_g": 81.0},
+  "cheese":         {"category": "dairy", "calories": 402, "protein_g": 25.0,"carbs_g": 1.3, "fat_g": 33.0},
+  "yogurt":         {"category": "dairy", "calories": 59,  "protein_g": 10.0,"carbs_g": 3.6, "fat_g": 0.4},
+
+  "soy sauce":      {"category": "sauce", "calories": 53,  "protein_g": 8.0, "carbs_g": 4.9, "fat_g": 0.6},
+  "olive oil":      {"category": "sauce", "calories": 884, "protein_g": 0.0, "carbs_g": 0.0, "fat_g": 100.0},
+  "ketchup":        {"category": "sauce", "calories": 101, "protein_g": 1.7, "carbs_g": 27.0,"fat_g": 0.1},
+  "salsa":          {"category": "sauce", "calories": 36,  "protein_g": 1.5, "carbs_g": 7.0, "fat_g": 0.2},
+
+  "garlic":         {"category": "aromatic", "calories": 149, "protein_g": 6.4, "carbs_g": 33.0, "fat_g": 0.5},
+  "ginger":         {"category": "aromatic", "calories": 80,  "protein_g": 1.8, "carbs_g": 18.0, "fat_g": 0.8},
+  "basil":          {"category": "aromatic", "calories": 23,  "protein_g": 3.2, "carbs_g": 2.7,  "fat_g": 0.6},
+  "cilantro":       {"category": "aromatic", "calories": 23,  "protein_g": 2.1, "carbs_g": 3.7,  "fat_g": 0.5},
+  "scallion":       {"category": "aromatic", "calories": 32,  "protein_g": 1.8, "carbs_g": 7.3,  "fat_g": 0.2}
+}

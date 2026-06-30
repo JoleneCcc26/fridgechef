@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="860" viewBox="0 0 1180 860">
+<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,3 L0,6 Z" fill="#9AA5B1"/></marker></defs>
+<rect x="0" y="0" width="1180" height="860" rx="0" fill="#F3F7F4" stroke="#F3F7F4" stroke-width="0"/>
+<text x="590.0" y="52" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" fill="#1f2933" font-weight="bold" text-anchor="middle">FridgeChef - Agent Architecture</text>
+<text x="590.0" y="82" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#52606D" font-weight="normal" text-anchor="middle">Multi-agent (Google ADK) + custom MCP server + a safety gate</text>
+<rect x="440" y="110" width="300" height="58" rx="12" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2"/>
+<text x="590" y="135" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#2E7D32" font-weight="bold" text-anchor="middle">User</text>
+<text x="590" y="156" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="normal" text-anchor="middle">fridge items  +  allergies / diet</text>
+<line x1="590" y1="168" x2="590" y2="196" stroke="#9AA5B1" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="415" y="198" width="350" height="56" rx="12" fill="#FFFFFF" stroke="#1f2933" stroke-width="2"/>
+<text x="590" y="222" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#1f2933" font-weight="bold" text-anchor="middle">CLI  -  agent skill</text>
+<text x="590" y="242" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#52606D" font-weight="normal" text-anchor="middle">python -m fridgechef.cli  (demo | cook)</text>
+<line x1="590" y1="254" x2="590" y2="286" stroke="#9AA5B1" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="360" y="288" width="460" height="56" rx="12" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<text x="590" y="312" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#EF6C00" font-weight="bold" text-anchor="middle">Safety Gate - sanitize and screen   [security]</text>
+<text x="590" y="332" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="normal" text-anchor="middle">strip/bound input - remove allergen and off-diet items</text>
+<line x1="590" y1="344" x2="590" y2="376" stroke="#9AA5B1" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="150" y="380" width="880" height="250" rx="16" fill="#FFFFFF" stroke="#43A047" stroke-width="2.5"/>
+<text x="590" y="408" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#43A047" font-weight="bold" text-anchor="middle">ADK  SequentialAgent  (root_agent)</text>
+<rect x="210" y="428" width="260" height="150" rx="14" fill="#F1F8E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="340" y="458" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#2E7D32" font-weight="bold" text-anchor="middle">1 - Safety Checker</text>
+<text x="340" y="486" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="middle">verifies each item via</text>
+<text x="340" y="506" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#1565C0" font-weight="normal" text-anchor="middle">check_allergens()</text>
+<line x1="470" y1="503" x2="470" y2="503" stroke="#43A047" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="470" y="428" width="260" height="150" rx="14" fill="#F1F8E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="600" y="458" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#2E7D32" font-weight="bold" text-anchor="middle">2 - Recipe Creator</text>
+<text x="600" y="486" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="middle">invents a recipe;</text>
+<text x="600" y="506" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#1565C0" font-weight="normal" text-anchor="middle">lookup_nutrition()</text>
+<line x1="730" y1="503" x2="730" y2="503" stroke="#43A047" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="730" y="428" width="260" height="150" rx="14" fill="#F1F8E9" stroke="#2E7D32" stroke-width="2"/>
+<text x="860" y="458" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#2E7D32" font-weight="bold" text-anchor="middle">3 - Shopping Planner</text>
+<text x="860" y="486" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" font-weight="normal" text-anchor="middle">gap list + safe swaps;</text>
+<text x="860" y="506" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#1565C0" font-weight="normal" text-anchor="middle">suggest_substitution()</text>
+<line x1="340" y1="578" x2="340" y2="648" stroke="#9AA5B1" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="600" y1="578" x2="600" y2="648" stroke="#9AA5B1" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="860" y1="578" x2="860" y2="648" stroke="#9AA5B1" stroke-width="2" marker-end="url(#ah)"/>
+<text x="590" y="612" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#52606D" font-weight="normal" text-anchor="middle">each specialist calls tools over MCP (McpToolset, stdio)</text>
+<rect x="210" y="650" width="760" height="86" rx="14" fill="#E3F2FD" stroke="#1565C0" stroke-width="2"/>
+<text x="590" y="676" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#1565C0" font-weight="bold" text-anchor="middle">MCP Server  -  fridgechef-kitchen   (FastMCP, stdio)</text>
+<rect x="235" y="694" width="155.2" height="30" rx="15" fill="#FFFFFF" stroke="#1565C0" stroke-width="1.5"/>
+<text x="312.6" y="714" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#1565C0" font-weight="normal" text-anchor="middle">lookup_nutrition</text>
+<rect x="402.2" y="694" width="147.0" height="30" rx="15" fill="#FFFFFF" stroke="#1565C0" stroke-width="1.5"/>
+<text x="475.7" y="714" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#1565C0" font-weight="normal" text-anchor="middle">check_allergens</text>
+<rect x="561.2" y="694" width="188.0" height="30" rx="15" fill="#FFFFFF" stroke="#1565C0" stroke-width="1.5"/>
+<text x="655.2" y="714" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#1565C0" font-weight="normal" text-anchor="middle">suggest_substitution</text>
+<rect x="761.2" y="694" width="147.0" height="30" rx="15" fill="#FFFFFF" stroke="#1565C0" stroke-width="1.5"/>
+<text x="834.7" y="714" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#1565C0" font-weight="normal" text-anchor="middle">pantry_overview</text>
+<line x1="590" y1="736" x2="590" y2="766" stroke="#9AA5B1" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="360" y="768" width="460" height="52" rx="12" fill="#FFFFFF" stroke="#52606D" stroke-width="2"/>
+<text x="590" y="790" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="bold" text-anchor="middle">Vetted knowledge base (local JSON)</text>
+<text x="590" y="808" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#52606D" font-weight="normal" text-anchor="middle">nutrition - allergens - substitutions   -  no facts invented</text>
+<rect x="40" y="650" width="150" height="86" rx="12" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<text x="115" y="678" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#EF6C00" font-weight="bold" text-anchor="middle">Offline engine</text>
+<text x="115" y="699" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">recipe_engine</text>
+<text x="115" y="716" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#52606D" font-weight="normal" text-anchor="middle">no API key</text>
+<line x1="190" y1="693" x2="210" y2="693" stroke="#9AA5B1" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="990" y="650" width="150" height="86" rx="12" fill="#FFF3E0" stroke="#EF6C00" stroke-width="2"/>
+<text x="1065" y="675" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#EF6C00" font-weight="bold" text-anchor="middle">Final gate</text>
+<text x="1065" y="696" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1f2933" font-weight="normal" text-anchor="middle">re-validate</text>
+<text x="1065" y="713" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#52606D" font-weight="normal" text-anchor="middle">recipe -&gt; safe</text>
+<line x1="970" y1="693" x2="990" y2="693" stroke="#9AA5B1" stroke-width="2" marker-end="url(#ah)"/>
+</svg>

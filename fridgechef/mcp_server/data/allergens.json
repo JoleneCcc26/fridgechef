@@ -1,0 +1,15 @@
+{
+  "egg":       ["egg"],
+  "shrimp":    ["shellfish"],
+  "salmon":    ["fish"],
+  "tofu":      ["soy"],
+  "soy sauce": ["soy", "gluten"],
+  "milk":      ["dairy"],
+  "butter":    ["dairy"],
+  "cheese":    ["dairy"],
+  "yogurt":    ["dairy"],
+  "bread":     ["gluten", "wheat"],
+  "pasta":     ["gluten", "wheat"],
+  "flour":     ["gluten", "wheat"],
+  "tortilla":  ["gluten", "wheat"]
+}

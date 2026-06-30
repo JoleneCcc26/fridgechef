@@ -1,0 +1,14 @@
+{
+  "milk":      [{"sub": "oat milk", "avoids": ["dairy"]}, {"sub": "soy milk", "avoids": ["dairy"], "warns": ["soy"]}],
+  "butter":    [{"sub": "olive oil", "avoids": ["dairy"]}, {"sub": "coconut oil", "avoids": ["dairy"]}],
+  "cheese":    [{"sub": "nutritional yeast", "avoids": ["dairy"]}],
+  "yogurt":    [{"sub": "coconut yogurt", "avoids": ["dairy"]}],
+  "egg":       [{"sub": "flax egg (1 tbsp ground flax + 3 tbsp water)", "avoids": ["egg"]}],
+  "pasta":     [{"sub": "rice noodles", "avoids": ["gluten", "wheat"]}, {"sub": "chickpea pasta", "avoids": ["gluten", "wheat"]}],
+  "bread":     [{"sub": "gluten-free bread", "avoids": ["gluten", "wheat"]}],
+  "flour":     [{"sub": "rice flour", "avoids": ["gluten", "wheat"]}, {"sub": "almond flour", "avoids": ["gluten", "wheat"], "warns": ["tree_nut"]}],
+  "tortilla":  [{"sub": "corn tortilla", "avoids": ["gluten", "wheat"]}],
+  "soy sauce": [{"sub": "coconut aminos", "avoids": ["soy", "gluten"]}],
+  "shrimp":    [{"sub": "king oyster mushroom", "avoids": ["shellfish"]}],
+  "tofu":      [{"sub": "chickpeas", "avoids": ["soy"]}]
+}

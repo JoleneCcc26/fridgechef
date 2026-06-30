@@ -1,0 +1,8 @@
+# Core dependencies for the live ADK multi-agent path (`fridgechef cook` / `adk web`).
+# The offline path (`fridgechef demo`) and the test suite only need `mcp`.
+google-adk>=1.0.0          # Google Agent Development Kit: LlmAgent, SequentialAgent, McpToolset
+mcp>=1.2.0                 # Model Context Protocol SDK (our custom kitchen server + ADK client)
+python-dotenv>=1.0         # optional: load GOOGLE_API_KEY from a local .env file
+
+# --- development only ---
+pytest>=7.0                # run `pytest` from the repo root
